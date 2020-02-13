@@ -40,7 +40,7 @@ Output: DC5V/4.5A Max Total
 
 #### Computing core
 
-Raspberry Pi 4.
+Raspberry Pi 4. 4 GB RAM edition.
 
 Enclosed in a FLIRC metal case for heat dissipation.
 
@@ -100,6 +100,25 @@ Strap your phone to the wrist of the same hand which holds Twiddler.
 Raspbian Linux is a good starting point, but as  person with Gentoo background I am now using gentoo-on-rpi-64bit - rpi-targeted gentoo-based downstream distro by Sakaki.
 
 #### Applications
+
+##### Calendar notifications
+
+I get notifications about upcoming calendar events via
+
+* synthesized speech to audio outputs (all connected - bluetooth and wired),
+* text message to my MiBand 3 wristwatch.
+
+I use a small program I wrote myself for this. I will publish it soon.
+
+##### Web browser
+
+Normal, full-blown desktop browsers such as Firefox and Chromium are available.
+
+This means all sorts of good things. For example, following Google Maps URL doesn't redirect you to the phone application, which in turn requires you to log in with Google Account on your device. It just opens the web application of Google Maps.
+
+##### Any Linux desktop applications
+
+It is very nice to be able to use the same applications, and hence workflows, on the go. Whatever you use, as long as it runs on aarch64 architecture and with 4 GB of RAM, will work.
 
 ## Rationale
 
