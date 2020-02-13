@@ -52,7 +52,7 @@ Can be used via Bluetooth or via USB cable.
 ##### Arm mount for a smartphone
 
 [Rotatable and detachable armband phone mount by VUP](https://www.amazon.co.uk/VUP-Rotatable-Universal-Compatible-Smartphone-Black/dp/B06XSZ375C)
-![Photo of the armband](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/armband.png)
+![Photo of the armband](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/armband.jpg)
 
 Android phone turned out to be a very good display for the wearable computer, it just needs to be connected to it via VNC protocol.
 
