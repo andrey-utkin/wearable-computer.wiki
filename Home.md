@@ -2,7 +2,7 @@
 
 ![Photo of me using my wearable computer](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/front.jpg)
 
-![Input device and remote desktop on a smartphone](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/twiddler_and_phone.jpg)
+[More photos](https://github.com/andrey-utkin/wearable-computer/wiki/Photos-and-video)
 
 ## Motivation
 
