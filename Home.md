@@ -53,6 +53,24 @@ A joystick and a chorded keyboard.
 
 Can be used via Bluetooth or via USB cable.
 
+##### Bluetooth earpiece
+
+[Jabra Mini](https://www.jabra.co.uk/bluetooth-headsets/jabra-mini)
+
+Optional.
+
+I just had it before, and I used it paired to both the wearable computer and my Android phone, which works flawlessly.
+
+##### Wired earbuds
+
+[Avantree Sports Headphones](https://www.amazon.co.uk/gp/product/B078T9HFDJ/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)
+
+Just any cheap earbuds. Wires are messy, but more reliable audio delivery than Bluetooth is handy to have as an option.
+
+Most of time I keep them in the upper pocket of the vest, so that I hear the notifications.
+
+#### Accessories
+
 ##### Arm mount for a smartphone
 
 [Rotatable and detachable armband phone mount by VUP](https://www.amazon.co.uk/VUP-Rotatable-Universal-Compatible-Smartphone-Black/dp/B06XSZ375C)
@@ -69,9 +87,11 @@ Strap your phone to the wrist of the same hand which holds Twiddler.
 |--------------|---------
 |vest          | 75 GBP
 |power bank    | 22 GBP
-|rpi4          | 55 GPB
-|twiddler      | 200 GPB
-|wrist band    | 8 GPB
+|rpi4          | 55 GBP
+|twiddler      | 200 GBP
+|wrist band    | 8 GBP
+|wired earbuds | 14 GBP
+|earpiece      | 20 GBP
 
 ### Software
 
