@@ -1,6 +1,6 @@
 # My Wearable Computer
 
-![Photo of me using my wearable computer](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/front.jpg | width=500)
+![Photo of me using my wearable computer](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/front.jpg)
 
 ## Motivation
 
