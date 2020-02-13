@@ -2,6 +2,8 @@
 
 ![Photo of me using my wearable computer](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/front.jpg)
 
+![Input device and remote desktop on a smartphone](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/twiddler_and_phone.jpg)
+
 ## Motivation
 
 I am proficient in software engineering in Unix-like environments. Until I have built and polished the wearable computer, I couldn't get full benefits of this in all sorts of 'on the go' environments, for example, while walking or looking after my kid.
