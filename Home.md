@@ -12,6 +12,16 @@ However great it is, Unix geeks know we could do better. Being used to modify an
 
 ### Hardware
 
+#### Chassis
+
+'Gecko' running vest by Montane.
+
+Therare many manufacturers making such vests. My choice was based on such factors:
+
+* side pockets big enough to accomodate the computing core and the battery (separately)
+* appearance not too bright for business environment
+
+
 #### Power supply
 
 TODO photo
@@ -40,6 +50,8 @@ TODO photo
 A joystick and a chorded keyboard.
 
 Can be used via Bluetooth or via USB cable.
+
+#### Bill ofmaterials
 
 ### Software
 
