@@ -42,15 +42,14 @@ Enclosed in a FLIRC metal case for heat dissipation.
 
 #### Input and output devices
 
-##### Twiddler 3
-
-TODO photo
+##### [Twiddler 3](https://twiddler.tekgear.com/)
+![Photo of Twiddler](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/twiddler.png)
 
 A joystick and a chorded keyboard.
 
 Can be used via Bluetooth or via USB cable.
 
-#### Wrist strap for a smartphone
+##### Wrist strap for a smartphone
 
 Android phone turned out to be a very good display.
 
