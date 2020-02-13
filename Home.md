@@ -15,6 +15,7 @@ However great it is, Unix geeks know we could do better. Being used to modify an
 #### Chassis
 
 ['VIA Gecko' running vest by Montane](https://www.montane.co.uk/packs-c98/via-gecko-vest-p769).
+![Photo of the vest](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/via-gecko-vest.jpg)
 
 There are many manufacturers making such vests. My choice was based on such factors:
 
@@ -24,6 +25,7 @@ There are many manufacturers making such vests. My choice was based on such fact
 #### Power supply
 
 [RAVPOWER RP-PB19](https://www.ravpower.com/products/rp-pb19-16750mah-power-bank)
+![Photo of the USB Power Bank used as the power supply](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/rp-pb19.png)
 
 Two ports: 2.1A and 2.4A max.
 2.1A port delivers stable power even when you start and stop charging it. This makes it an uninterruptible power supply, making it possible to have uptime of many days.
