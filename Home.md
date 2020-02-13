@@ -1,8 +1,10 @@
 # My Wearable Computer
 
+[Photo of me using my wearable computer](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/front.jpg | width=500)
+
 ## Motivation
 
-I am proficient in software engineering in Unix-like environments. Unfortunately, until I've built and polished the wearable computer, I couldn't get full benefits of this in all sorts of 'on the go' environments, for example, while walking or looking after my kid.
+I am proficient in software engineering in Unix-like environments. Until I have built and polished the wearable computer, I couldn't get full benefits of this in all sorts of 'on the go' environments, for example, while walking or looking after my kid.
 
 The advancement of the smartphone technology has brought huge benefits to the civilisation, making it affordable for many people to have a portable multi-purpose digital assistant with a powerful computing unit and a mind blowing amount of data storage.
 
