@@ -2,11 +2,11 @@
 
 ## Motivation
 
-I am proficient in software engineering in Unix-like environments. Unfortunately, up to now I cannot get full benefits of this in all sorts of 'on the go' environments, for example, while walking or looking after my kid.
+I am proficient in software engineering in Unix-like environments. Unfortunately, until I've built and polished the wearable computer, I couldn't get full benefits of this in all sorts of 'on the go' environments, for example, while walking or looking after my kid.
 
 The advancement of the smartphone technology has brought huge benefits to the civilisation, making it affordable for many people to have a portable multi-purpose digital assistant with a powerful computing unit and a mind blowing amount of data storage.
 
-However great it is, Unix geeks know we could do better. Being used to modify and combine the software in our systems easily, it's hard to give up these freedoms. Both iPhone and Android, while having FOSS components, make it very hard and risky to modify the software. The only approved way to extend the functionality of the system is to (create and) install a necessary purpose-built application. But developing even a simple mobile app on these mainstream platforms requires orders of magnitude more effort than writing a simple Unix script, needs more rare skills, and in the end, mobile apps don't lend their power to each other as Unix programs do. This is why the community effort for making the traditional Unix-style environment available to users never stops, despite the lack of backing by large corporations: affordability of custom computing.
+However great it is, Unix geeks know we could do better. Being used to modifying and combining the software in our systems easily, it's hard to give up these freedoms. Both iPhone and Android, while having FOSS components, make it very hard and risky to modify the software. The only approved way to extend the functionality of the system is to (create and) install a necessary purpose-built application. But developing even a simple mobile app on these mainstream platforms requires orders of magnitude more effort than writing a simple Unix script, needs more rare skills, and in the end, mobile apps don't lend their power to each other as Unix programs do. This is why the community effort for making the traditional Unix-style environment available to users never stops, despite the lack of backing by large corporations: affordability of custom computing.
 
 ## Specification
 
