@@ -7,4 +7,7 @@
 
 ![Battery in a pocket](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/my/battery.jpg)
 
-![Using the input device and remote desktop](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/video/twiddler.mp4)
+<video controls="controls">
+  <source type="video/mp4" src="https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/video/twiddler.mp4"></source>
+  <p>Your browser does not support the video element.</p>
+</video>
