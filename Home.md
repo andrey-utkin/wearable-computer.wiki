@@ -64,12 +64,14 @@ Strap your phone to the wrist of the same hand which holds Twiddler.
 
 #### Bill of materials
 
-vest
-power bank
-rpi4 55 gbp
-twiddler 
-wrist band
 
+|Item          | Price
+|--------------|---------
+|vest          | 75 GBP
+|power bank    | 22 GBP
+|rpi4          | 55 GPB
+|twiddler      | 200 GPB
+|wrist band    | 8 GPB
 
 ### Software
 
