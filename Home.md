@@ -14,23 +14,21 @@ However great it is, Unix geeks know we could do better. Being used to modify an
 
 #### Chassis
 
-'Gecko' running vest by Montane.
+['VIA Gecko' running vest by Montane](https://www.montane.co.uk/packs-c98/via-gecko-vest-p769).
 
 There are many manufacturers making such vests. My choice was based on such factors:
 
-* side pockets big enough to accomodate the computing core and the battery (separately)
-* appearance not too bright for business environment
+* big enough side pockets,
+* discreet appearance.
 
 #### Power supply
 
-TODO photo
+[RAVPOWER RP-PB19](https://www.ravpower.com/products/rp-pb19-16750mah-power-bank)
 
 Two ports: 2.1A and 2.4A max.
 2.1A port delivers stable power even when you start and stop charging it. This makes it an uninterruptible power supply, making it possible to have uptime of many days.
 
-Manufacturer: RAVPOWER  
-Model: RP-PB19  
-Capacity: 16750 mAh / 61.9 Wh  
+Capacity: 16750 mAh/61.9 Wh  
 Input: DC5V/2A  
 Output: DC5V/4.5A Max Total
 
