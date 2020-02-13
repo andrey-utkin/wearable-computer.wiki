@@ -21,7 +21,6 @@ There are many manufacturers making such vests. My choice was based on such fact
 * side pockets big enough to accomodate the computing core and the battery (separately)
 * appearance not too bright for business environment
 
-
 #### Power supply
 
 TODO photo
@@ -51,6 +50,12 @@ A joystick and a chorded keyboard.
 
 Can be used via Bluetooth or via USB cable.
 
+#### Wrist strap for a smartphone
+
+Android phone turned out to be a very good display.
+
+Strap your phone to the wrist of the same hand which holds Twiddler.
+
 #### Bill of materials
 
 vest
@@ -63,6 +68,8 @@ wrist band
 ### Software
 
 #### Operating System
+
+Raspbian Linux is a good starting point, but as  person with Gentoo background I am now using gentoo-on-rpi-64bit - rpi-targeted gentoo-based downstream distro by Sakaki.
 
 #### Applications
 
