@@ -49,9 +49,12 @@ A joystick and a chorded keyboard.
 
 Can be used via Bluetooth or via USB cable.
 
-##### Wrist strap for a smartphone
+##### Arm mount for a smartphone
 
-Android phone turned out to be a very good display.
+[Rotatable and detachable armband phone mount by VUP](https://www.amazon.co.uk/VUP-Rotatable-Universal-Compatible-Smartphone-Black/dp/B06XSZ375C)
+![Photo of the armband](https://raw.githubusercontent.com/andrey-utkin/wearable-computer/master/img/armband.png)
+
+Android phone turned out to be a very good display for the wearable computer, it just needs to be connected to it via VNC protocol.
 
 Strap your phone to the wrist of the same hand which holds Twiddler.
 
