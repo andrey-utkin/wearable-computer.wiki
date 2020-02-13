@@ -10,24 +10,36 @@
 
 TODO photo
 
-Manufacturer: RAVPOWER
-
-Model: RP-PB19
-
-Capacity: 16750 mAh / 61.9 Wh
-
-Input: DC5V/2A
-
-Output: DC5V/4.5A Max Total
-
 Two ports: 2.1A and 2.4A max.
 2.1A port delivers stable power even when you start and stop charging it. This makes it an uninterruptible power supply, making it possible to have uptime of many days.
 
+Manufacturer: RAVPOWER  
+Model: RP-PB19  
+Capacity: 16750 mAh / 61.9 Wh  
+Input: DC5V/2A  
+Output: DC5V/4.5A Max Total
+
 #### Computing core
+
+Raspberry Pi 4.
+
+Enclosed in a FLIRC metal case for heat dissipation.
 
 #### Input and output devices
 
+##### Twiddler 3
+
+TODO photo
+
+A joystick and a chorded keyboard.
+
+Can be used via Bluetooth or via USB cable.
+
 ### Software
+
+#### Operating System
+
+#### Applications
 
 ## Rationale
 
