@@ -16,7 +16,7 @@ However great it is, Unix geeks know we could do better. Being used to modify an
 
 'Gecko' running vest by Montane.
 
-Therare many manufacturers making such vests. My choice was based on such factors:
+There are many manufacturers making such vests. My choice was based on such factors:
 
 * side pockets big enough to accomodate the computing core and the battery (separately)
 * appearance not too bright for business environment
@@ -51,7 +51,14 @@ A joystick and a chorded keyboard.
 
 Can be used via Bluetooth or via USB cable.
 
-#### Bill ofmaterials
+#### Bill of materials
+
+vest
+power bank
+rpi4 55 gbp
+twiddler 
+wrist band
+
 
 ### Software
 
