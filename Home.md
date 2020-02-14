@@ -103,7 +103,7 @@ Raspbian Linux is a good starting point, but as  person with Gentoo background I
 
 ##### VNC
 
-The tool of my choice for getting visual information from my wearable computer is VNC.
+The tool of my choice for getting visual information from my wearable computer is VNC (I used Vufine+ HMD but it is not as productive and comfortable).
 
 To share an existing X11 session via VNC, i use `x11vnc` package.
 
