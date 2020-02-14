@@ -101,6 +101,21 @@ Raspbian Linux is a good starting point, but as  person with Gentoo background I
 
 #### Applications
 
+##### VNC
+
+The tool of my choice for getting visual information from my wearable computer is VNC.
+
+To share an existing X11 session via VNC, i use `x11vnc` package.
+
+To connect to it from Android phone, I use `MultiVNC` package from F-Droid.
+
+To get network connectivity between them I use many different methods.
+
+* Use local wireless LAN.
+* Enable Wifi tethering on Android.
+* Connect with a USB cable and enable USB networking.
+* Plug an additional Wifi adapter into Raspberry Pi, run `hostapd`, use that access point by Android.
+
 ##### Calendar notifications
 
 I get notifications about upcoming calendar events via
